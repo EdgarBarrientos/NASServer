@@ -1,7 +1,7 @@
 #EXTM3U
 
 #EXTINF:-1 tvg-name="Porton Izquierdo",Porton Izquierdo
-rtsp://EdgarRTSP:Edg4rWA.202@@192.168.4.26:554/stream0
+rtsp://EdgarRTSP:Edg4rWA.202%40@192.168.4.26:554/stream0
 
 #EXTINF:-1 tvg-name="Porton Derecho",Porton Derecho
-rtsp://EdgarRTSP:Edg4rWA.202@@192.168.4.31:554/stream0
+rtsp://EdgarRTSP:Edg4rWA.202%40@192.168.4.31:554/stream0
